@@ -1,0 +1,22 @@
+Calculando setups para máquina com 6 operações...
+Tarefa: 2, Operação: 1, ToolSetID: 4, ToolSetSize: 19
+Tarefa: 5, Operação: 1, ToolSetID: 2, ToolSetSize: 12
+Tarefa: 3, Operação: 1, ToolSetID: 1, ToolSetSize: 21
+Tarefa: 6, Operação: 1, ToolSetID: 7, ToolSetSize: 55
+Tarefa: 4, Operação: 1, ToolSetID: 4, ToolSetSize: 19
+Tarefa: 3, Operação: 2, ToolSetID: 2, ToolSetSize: 12
+Ferramentas carregadas inicialmente: 52/80
+Sets de ferramentas carregados: 1 2 4
+Machine 1:
+Setups: 2
+Calculando setups para máquina com 4 operações...
+Tarefa: 1, Operação: 1, ToolSetID: 5, ToolSetSize: 52
+Tarefa: 1, Operação: 2, ToolSetID: 1, ToolSetSize: 21
+Tarefa: 8, Operação: 1, ToolSetID: 6, ToolSetSize: 53
+Tarefa: 7, Operação: 1, ToolSetID: 3, ToolSetSize: 19
+Ferramentas carregadas inicialmente: 73/80
+Sets de ferramentas carregados: 1 5
+Machine 2:
+Setups: 2
+TOTAL DE SETUPS: 4
+VALOR OBJETIVO: 82

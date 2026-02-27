@@ -1,0 +1,55 @@
+=== COM A MINHA DIVISÃO DE MÁQUINAS ===
+Global:
+  Machines: 2
+  Capacity: 80
+  Total Operations: 10
+
+DEBUG: m=2 t=7 c=80
+Calculando setups para máquina com 5 operações...
+Tarefa: 1, Operação: 1, ToolSetID: 5, ToolSetSize: 52
+Tarefa: 3, Operação: 1, ToolSetID: 1, ToolSetSize: 21
+Tarefa: 5, Operação: 1, ToolSetID: 2, ToolSetSize: 12
+Tarefa: 6, Operação: 1, ToolSetID: 7, ToolSetSize: 55
+Tarefa: 7, Operação: 1, ToolSetID: 3, ToolSetSize: 19
+Ferramentas carregadas inicialmente: 73/80
+Sets de ferramentas carregados: 1 5
+Machine 1:
+Setups: 3
+sh: 1: pause: not found
+Calculando setups para máquina com 5 operações...
+Tarefa: 2, Operação: 1, ToolSetID: 4, ToolSetSize: 19
+Tarefa: 4, Operação: 1, ToolSetID: 4, ToolSetSize: 19
+Tarefa: 1, Operação: 2, ToolSetID: 1, ToolSetSize: 21
+Tarefa: 8, Operação: 1, ToolSetID: 6, ToolSetSize: 53
+Tarefa: 3, Operação: 2, ToolSetID: 2, ToolSetSize: 12
+Ferramentas carregadas inicialmente: 52/80
+Sets de ferramentas carregados: 1 2 4
+Machine 2:
+Setups: 1
+sh: 1: pause: not found
+TOTAL DE SETUPS: 4
+=== FIM DA AVALIACAO ===
+
+
+=== COM A DIVISÃO DO ARTIGO ==
+
+Maquina 0:
+Calculando setups para máquina com 6 operações...
+Tarefa: 2, Operação: 1, ToolSetID: 4, ToolSetSize: 19
+Tarefa: 5, Operação: 1, ToolSetID: 2, ToolSetSize: 12
+Tarefa: 3, Operação: 1, ToolSetID: 1, ToolSetSize: 21
+Tarefa: 6, Operação: 1, ToolSetID: 7, ToolSetSize: 55
+Tarefa: 4, Operação: 1, ToolSetID: 4, ToolSetSize: 19
+Tarefa: 3, Operação: 2, ToolSetID: 2, ToolSetSize: 12
+Ferramentas carregadas inicialmente: 52/80
+Sets de ferramentas carregados: 1 2 4
+  Setups: 2
+Maquina 1:
+Calculando setups para máquina com 4 operações...
+Tarefa: 1, Operação: 1, ToolSetID: 5, ToolSetSize: 52
+Tarefa: 1, Operação: 2, ToolSetID: 1, ToolSetSize: 21
+Tarefa: 8, Operação: 1, ToolSetID: 6, ToolSetSize: 53
+Tarefa: 7, Operação: 1, ToolSetID: 3, ToolSetSize: 19
+Ferramentas carregadas inicialmente: 73/80
+Sets de ferramentas carregados: 1 5
+  Setups: 2
